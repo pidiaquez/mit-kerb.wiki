@@ -1,6 +1,8 @@
-Welcome to the mit-kerb wiki!
+Welcome this is a quick HowTo on steps to generate a new kerberos Principal
 
-Just a Notepad with commands as reference to create user headless keytab for remote connection
+***
+
+you can use this commands as reference to create user headless keytab for remote connection
 
 all these actions need to be performed with a valid session ticket from Kerberos Admin account
 
@@ -41,6 +43,6 @@ ktutil: add_entry -password -p jdbchive@DOMAIN.COM -k 1 -e aes256-cts-hmac-sha1-
 Password for jdbchive@DOMAIN.COM:
 ktutil: wkt /home/jdbchive/jdbchive.keytab
 ktutil: quit
-[root@c435-node2 ~]# ls -la /home/jdbchive/jdbchive.keytab
+[root@HOST~]# ls -la /home/jdbchive/jdbchive.keytab
 -rw------- 1 root root 76 Oct 8 01:06 /home/jdbchive/jdbchive.keytab
 chown jdbchive /home/jdbchive/jdbchive.keytab
